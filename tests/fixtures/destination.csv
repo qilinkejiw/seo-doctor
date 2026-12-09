@@ -1,0 +1,4 @@
+destination_url,status,title,canonical
+https://destination.example/a,200,Page A,https://destination.example/a
+https://destination.example/b,404,Page B,https://destination.example/a
+https://destination.example/b,200,Page B,https://destination.example/b
